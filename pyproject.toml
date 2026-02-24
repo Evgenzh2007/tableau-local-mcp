@@ -1,0 +1,38 @@
+[project]
+name = "tableau-local-mcp"
+version = "1.0.0"
+description = "MCP server for reading, modifying, and querying Tableau workbook files locally"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Evgeny Ovchar"}
+]
+keywords = ["tableau", "mcp", "model-context-protocol", "claude", "workbook", "hyper"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+
+dependencies = [
+    "mcp>=1.0.0",
+    "lxml>=5.0.0",
+    "pydantic>=2.0.0",
+    "tableauhyperapi>=0.0.19000",
+]
+
+[project.urls]
+Homepage = "https://github.com/evgenyovchar/tableau-local-mcp"
+Repository = "https://github.com/evgenyovchar/tableau-local-mcp"
+Issues = "https://github.com/evgenyovchar/tableau-local-mcp/issues"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
